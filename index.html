@@ -1,1 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talal Yaser Bajsair | Data Science Portfolio</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #101923;
+      --surface: #182633;
+      --text: #f1f5f6;
+      --muted: #b9c9d1;
+      --accent: #77dfcd;
+      --line: #344754;
+    }
 
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+    main, nav {
+      width: min(100% - 40px, 960px);
+      margin: auto;
+    }
+    nav {
+      display: flex;
+      gap: 12px 24px;
+      flex-wrap: wrap;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    a { color: var(--accent); text-underline-offset: 4px; }
+    nav a { color: var(--muted); }
+    a:hover, a:focus-visible { color: white; }
+    header { padding: clamp(48px, 9vw, 96px) 0 40px; }
+    h1, h2, h3 { line-height: 1.2; }
+    h1 {
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      letter-spacing: -0.05em;
+      margin: 0 0 16px;
+    }
+    h2 { font-size: 1.65rem; margin: 0 0 20px; }
+    h3 { font-size: 1.12rem; margin: 0 0 10px; }
+    p { color: var(--muted); margin: 8px 0 16px; }
+    header p { max-width: 65ch; }
+    .role { color: var(--accent); font-weight: 650; }
+    section { padding: 32px 0; border-top: 1px solid var(--line); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+      gap: 16px;
+    }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    article p:last-child { margin-bottom: 0; }
+    .tools { color: var(--accent); font-size: 0.9rem; }
+    ul { padding-left: 22px; }
+    li + li { margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+  </nav>
+
+  <main>
+    <header>
+      <h1>Talal Yaser Bajsair</h1>
+      <p class="role">Data Science Graduate · Riyadh, Saudi Arabia</p>
+      <p>
+        I work with Python, SQL, and Power BI to explore data and explain
+        results. During my HR analytics placement at AWPT, I built dashboards
+        for training and manager evaluation. My academic projects explore
+        how machine learning models classify text and images.
+      </p>
+      <a href="https://github.com/talalyaserabc-dotcom?tab=repositories">
+        View my GitHub projects
+      </a>
+    </header>
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="grid">
+        <article>
+          <h3>HR Training Dashboard</h3>
+          <p>
+            Cleaned and transformed HR data and built an interactive
+            dashboard to help the HR team review training indicators.
+          </p>
+          <p class="tools">Power BI · Power Query · HR Analytics</p>
+        </article>
+
+        <article>
+          <h3>IMDB Sentiment Analysis</h3>
+          <p>
+            Compared a Random Forest using TF-IDF features with an LSTM
+            to classify movie reviews as positive or negative.
+          </p>
+          <p class="tools">Python · TF-IDF · TensorFlow</p>
+        </article>
+
+        <article>
+          <h3>Fashion-MNIST Classification</h3>
+          <p>
+            Compared logistic regression with a convolutional neural network
+            on clothing images. Used confusion matrices to examine which
+            clothing categories the models confused.
+          </p>
+          <p class="tools">Python · scikit-learn · Keras</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <h3>Data Analyst Trainee · HR Department</h3>
+      <p>Al Khorayef Water and Power Technologies (AWPT)</p>
+      <ul>
+        <li>Prepared HR data for monthly reporting on training, leave, and workforce indicators.</li>
+        <li>Built Power BI dashboards for Training &amp; Development and Manager Evaluation.</li>
+        <li>Worked with the HR team to interpret findings and support decisions.</li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <h3>Bachelor’s in Data Science</h3>
+      <p>Saudi Electronic University · 2022–2026</p>
+      <p>GPA 3.68 · Second Class Honors</p>
+    </section>
+
+    <section id="certifications">
+      <h2>Certifications &amp; Activities</h2>
+      <ul>
+        <li>AI Engineer for Data Scientists Associate</li>
+        <li>PIF Innovation Hackathon 2026</li>
+        <li>Introduction to Data Science · Cisco Networking Academy · December 2026</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
